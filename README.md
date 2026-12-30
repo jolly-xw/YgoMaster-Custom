@@ -1,0 +1,1 @@
+解压替换掉自己YgoMaster目录下的两个文件：YgoMaster.exe和YgoMasterClient.exe
